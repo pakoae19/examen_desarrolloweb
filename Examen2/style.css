@@ -1,0 +1,33 @@
+input {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Tarjetas */
+.item {
+    padding: 20px;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* menos de 600px */
+@media (width < 600px) {
+    .item {
+        width: 100%;
+    }
+}
+
+/* más de 600px */
+@media (width >= 600px) {
+    .item {
+        width:33.33%;
+    }
+}
